@@ -62,24 +62,6 @@ The project includes:
 - Survival patterns varied across passenger age groups.
 - Ticket fares and family sizes showed interesting patterns for further analysis.
 
-## Project Structure
-
-```text
-Syntecxhub_Titanic_EDA/
-│
-├── Titanic_EDA_Syntecxhub.ipynb
-├── titanic_cleaned.csv
-├── Titanic_EDA_Report.txt
-├── README.md
-│
-└── Titanic_EDA_Charts/
-    ├── survival_gender.png
-    ├── survival_class.png
-    ├── age_distribution.png
-    ├── age_boxplot.png
-    └── survival_heatmap.png
-```
-
 ## Conclusion
 
 This project demonstrates the application of Exploratory Data Analysis using Python. It highlights how data cleaning, statistical analysis and visualization can help discover meaningful patterns in real-world datasets.
